@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none" preserveAspectRatio="xMidYMid slice">
+  <rect width="800" height="500" fill="#F0F9FF"/>
+  <rect x="60" y="70" width="680" height="360" rx="20" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2"/>
+  <!-- Route & safety shield geometry -->
+  <path d="M140 340 C260 340, 280 180, 400 180 C520 180, 540 310, 660 210" stroke="#0369A1" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 8"/>
+  <circle cx="140" cy="340" r="14" fill="#0369A1" fill-opacity="0.2" stroke="#0369A1" stroke-width="3"/>
+  <circle cx="140" cy="340" r="5" fill="#0369A1"/>
+  <circle cx="660" cy="210" r="14" fill="#0369A1" fill-opacity="0.2" stroke="#0369A1" stroke-width="3"/>
+  <circle cx="660" cy="210" r="5" fill="#0369A1"/>
+  <path d="M400 110 L465 138 V192 C465 236 436 274 400 288 C364 274 335 236 335 192 V138 L400 110Z" fill="#E0F2FE" stroke="#0369A1" stroke-width="3"/>
+  <path d="M380 198 L394 212 L424 180" stroke="#0369A1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

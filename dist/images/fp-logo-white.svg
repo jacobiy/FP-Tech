@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 44" fill="none" role="img" aria-label="FP Technologies logo white">
+  <rect x="2" y="4" width="36" height="36" rx="4" fill="#FFFFFF"/>
+  <path d="M12 14H27V18H16.5V21H24.5V25H16.5V31H12V14Z" fill="#09090B"/>
+  <path d="M21 21H27C29.2091 21 31 22.7909 31 25C31 27.2091 29.2091 29 27 29H23V25H26.5C27.0523 25 27.5 24.5523 27.5 24C27.5 23.4477 27.0523 23 26.5 23H21V21Z" fill="#71717A"/>
+  <text x="48" y="24" font-family="Manrope, Inter, system-ui, sans-serif" font-weight="800" font-size="18" letter-spacing="-0.4" fill="#FFFFFF">FP Technologies</text>
+  <text x="48" y="36" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="8.2" letter-spacing="1.4" fill="#A1A1AA">FOR THE PEOPLE TECHNOLOGIES</text>
+</svg>

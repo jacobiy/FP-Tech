@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050507"/>
+      <stop offset="55%" stop-color="#111114"/>
+      <stop offset="100%" stop-color="#27272A"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1220 260) rotate(135) scale(860 640)">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="40%" stop-color="#D4D4D8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="facade1" x1="880" y1="0" x2="1440" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#A1A1AA" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="facade2" x1="1100" y1="60" x2="1600" y2="860" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#E4E4E7" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="1500" y1="0" x2="620" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="leftScrim" x1="0" y1="0" x2="1050" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090B" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#09090B" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <rect width="1600" height="900" fill="url(#spot)"/>
+
+  <!-- Dramatic diagonal architectural light shaft -->
+  <polygon points="1220,0 1580,0 980,900 540,900" fill="url(#beam)"/>
+
+  <!-- Monumental brutalist / glass architectural planes -->
+  <polygon points="820,900 1060,110 1380,110 1160,900" fill="url(#facade1)" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.5"/>
+  <polygon points="1040,900 1260,30 1600,30 1600,900" fill="url(#facade2)" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="1.5"/>
+  <polygon points="1280,900 1440,210 1600,210 1600,900" fill="#09090B" fill-opacity="0.65" stroke="#FFFFFF" stroke-opacity="0.26" stroke-width="1"/>
+
+  <!-- Crisp architectural structural ribs -->
+  <g stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1.2">
+    <line x1="1060" y1="110" x2="1060" y2="900"/>
+    <line x1="1140" y1="110" x2="1140" y2="900"/>
+    <line x1="1220" y1="110" x2="1220" y2="900"/>
+    <line x1="1300" y1="30" x2="1300" y2="900"/>
+    <line x1="1380" y1="30" x2="1380" y2="900"/>
+    <line x1="1460" y1="30" x2="1460" y2="900"/>
+  </g>
+
+  <!-- Horizontal architectural floorplates -->
+  <g stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1">
+    <line x1="940" y1="260" x2="1600" y2="260"/>
+    <line x1="900" y1="380" x2="1600" y2="380"/>
+    <line x1="860" y1="500" x2="1600" y2="500"/>
+    <line x1="830" y1="620" x2="1600" y2="620"/>
+    <line x1="800" y1="740" x2="1600" y2="740"/>
+  </g>
+
+  <!-- Left legibility scrim so white headline always has crisp contrast -->
+  <rect width="1050" height="900" fill="url(#leftScrim)"/>
+</svg>
