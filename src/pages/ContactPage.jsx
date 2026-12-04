@@ -49,7 +49,7 @@ export default function ContactPage() {
 
     setStatus({
       type: 'success',
-      text: 'Thank you for your message. Your enquiry has been prepared — official contact routing will be connected upon deployment.',
+      text: 'Thank you for your message. Your enquiry has been prepared. Official contact routing will be connected upon deployment.',
     });
     setForm(INITIAL_FORM);
   };
@@ -247,7 +247,7 @@ export default function ContactPage() {
               </span>
               <h2 className="font-display text-2xl font-bold text-zinc-950">FP Technologies (Pty) Ltd</h2>
               <p className="text-sm text-zinc-600 leading-relaxed">
-                For The People Technologies — registered in South Africa.
+                For The People Technologies, registered in South Africa.
               </p>
               <div className="pt-4 border-t border-zinc-200 space-y-4 text-sm">
                 <div>

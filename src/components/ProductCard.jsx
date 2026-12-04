@@ -9,7 +9,7 @@ export default function ProductCard({ product, index = 0 }) {
       variants={fadeUpItem}
       whileHover={{ y: -4 }}
       transition={SPRING_SNAPPY}
-      className="group bg-white border border-zinc-200 hover:border-zinc-950 transition-colors duration-200 flex flex-col justify-between p-5 sm:p-7"
+      className="group rounded-2xl bg-white border border-zinc-300 shadow-sm hover:shadow-md hover:border-zinc-950 transition-all duration-200 flex flex-col justify-between p-5 sm:p-7"
     >
       <div>
         <div className="flex items-center justify-between gap-4 pb-4 border-b border-zinc-200">

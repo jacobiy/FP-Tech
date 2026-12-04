@@ -1,24 +1,32 @@
 import { useEffect, useState } from 'react';
-import { Link, NavLink, useLocation } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
 import { EASE_DRAMATIC, SPRING_SNAPPY } from '../motion/motionTokens';
 
 const NAV_LINKS = [
-  { to: '/', label: 'Home', end: true },
+  { to: '/', label: 'Home' },
   { to: '/about', label: 'About Us' },
   { to: '/products', label: 'Our Products' },
-  { to: '/approach', label: 'Our Approach' },
+  { to: '/journey', label: 'Our Journey' },
   { to: '/contact', label: 'Contact' },
 ];
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
+  const currentPath = `${pathname}${hash}`;
+
+  const isLinkActive = (to) => {
+    if (to === '/') return pathname === '/';
+    if (to.includes('#')) return currentPath === to;
+    if (to === '/products') return pathname.startsWith('/products');
+    return pathname === to && !hash;
+  };
 
   useEffect(() => {
     setMenuOpen(false);
-  }, [pathname]);
+  }, [pathname, hash]);
 
   useEffect(() => {
     if (!menuOpen) return;
@@ -48,35 +56,33 @@ export default function Navbar() {
         </Link>
 
         <nav aria-label="Primary navigation" className="hidden md:flex items-center gap-1">
-          {NAV_LINKS.map((item) => (
-            <NavLink
-              key={item.to}
-              to={item.to}
-              end={item.end}
-              className="relative px-4 py-2 text-sm transition-colors duration-150"
-            >
-              {({ isActive }) => (
-                <>
-                  {isActive && (
-                    <motion.span
-                      layoutId="nav-active-underline"
-                      transition={SPRING_SNAPPY}
-                      className="absolute bottom-0 left-4 right-4 h-[2px] bg-zinc-950"
-                    />
-                  )}
-                  <span
-                    className={
-                      isActive
-                        ? 'font-semibold text-zinc-950'
-                        : 'font-medium text-zinc-600 hover:text-zinc-950'
-                    }
-                  >
-                    {item.label}
-                  </span>
-                </>
-              )}
-            </NavLink>
-          ))}
+          {NAV_LINKS.map((item) => {
+            const active = isLinkActive(item.to);
+            return (
+              <Link
+                key={item.to}
+                to={item.to}
+                className="relative px-3.5 py-2 text-sm transition-colors duration-150 whitespace-nowrap"
+              >
+                {active && (
+                  <motion.span
+                    layoutId="nav-active-underline"
+                    transition={SPRING_SNAPPY}
+                    className="absolute bottom-0 left-3.5 right-3.5 h-[2px] bg-zinc-950"
+                  />
+                )}
+                <span
+                  className={
+                    active
+                      ? 'font-semibold text-zinc-950'
+                      : 'font-medium text-zinc-600 hover:text-zinc-950'
+                  }
+                >
+                  {item.label}
+                </span>
+              </Link>
+            );
+          })}
         </nav>
 
         <div className="flex items-center gap-3 shrink-0">
@@ -111,22 +117,22 @@ export default function Navbar() {
             className="md:hidden border-t border-zinc-200 bg-white overflow-hidden"
           >
             <div className="px-5 py-4 space-y-1">
-              {NAV_LINKS.map((item) => (
-                <NavLink
-                  key={item.to}
-                  to={item.to}
-                  end={item.end}
-                  className={({ isActive }) =>
-                    `block px-3 py-2.5 rounded text-base ${
-                      isActive
+              {NAV_LINKS.map((item) => {
+                const active = isLinkActive(item.to);
+                return (
+                  <Link
+                    key={item.to}
+                    to={item.to}
+                    className={`block px-3 py-2.5 rounded text-base ${
+                      active
                         ? 'font-semibold bg-zinc-100 text-zinc-950'
                         : 'font-medium text-zinc-600 hover:text-zinc-950 hover:bg-zinc-50'
-                    }`
-                  }
-                >
-                  {item.label}
-                </NavLink>
-              ))}
+                    }`}
+                  >
+                    {item.label}
+                  </Link>
+                );
+              })}
               <div className="pt-3">
                 <Link
                   to="/contact"

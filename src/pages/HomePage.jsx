@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 import { PRODUCTS, PRINCIPLES, APPROACH_STEPS } from '../data/siteData';
+import PhilosophyStack from '../components/PhilosophyStack';
 import {
   AnimatedRule,
   KineticLine,
@@ -169,7 +170,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 6.5 Company Philosophy Section — Compact Editorial Ledger */}
+      {/* 6.5 Company Philosophy Section — Scroll-Stacking Card Deck */}
       <section className="py-14 sm:py-24 px-5 sm:px-6 lg:px-8 bg-zinc-50 border-y border-zinc-200">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-start">
           <RevealSection className="lg:col-span-5 lg:sticky lg:top-28">
@@ -182,31 +183,9 @@ export default function HomePage() {
             </p>
           </RevealSection>
 
-          <motion.div
-            variants={staggerContainer(0.06, 0.04)}
-            initial="hidden"
-            whileInView="visible"
-            viewport={VIEWPORT_ONCE}
-            className="lg:col-span-7 divide-y divide-zinc-200 border-y border-zinc-200"
-          >
-            {PRINCIPLES.map((item) => (
-              <motion.div
-                key={item.id}
-                variants={fadeUpItem}
-                className="py-4 sm:py-6 grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-6 items-baseline group"
-              >
-                <span className="sm:col-span-1 font-display text-xs font-bold tracking-widest text-zinc-500">
-                  {item.number}
-                </span>
-                <h3 className="sm:col-span-4 font-display text-base sm:text-lg font-bold text-zinc-950 group-hover:translate-x-1 transition-transform duration-200">
-                  {item.title}
-                </h3>
-                <p className="sm:col-span-7 text-sm text-zinc-600 leading-relaxed">
-                  {item.description}
-                </p>
-              </motion.div>
-            ))}
-          </motion.div>
+          <div className="lg:col-span-7">
+            <PhilosophyStack principles={PRINCIPLES} />
+          </div>
         </div>
       </section>
 
@@ -221,7 +200,7 @@ export default function HomePage() {
               </h2>
             </div>
             <Link
-              to="/approach"
+              to="/about#approach"
               className="inline-flex items-center gap-2 text-sm font-semibold text-zinc-950 hover:underline shrink-0 group"
             >
               <span>Full process</span>

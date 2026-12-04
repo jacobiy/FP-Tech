@@ -1,11 +1,11 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { MotionConfig } from 'framer-motion';
 import Layout from './components/Layout';
 import HomePage from './pages/HomePage';
 import AboutPage from './pages/AboutPage';
 import ProductsPage from './pages/ProductsPage';
 import ProductDetailPage from './pages/ProductDetailPage';
-import ApproachPage from './pages/ApproachPage';
+import JourneyPage from './pages/JourneyPage';
 import ContactPage from './pages/ContactPage';
 
 export default function App() {
@@ -18,7 +18,8 @@ export default function App() {
             <Route path="/about" element={<AboutPage />} />
             <Route path="/products" element={<ProductsPage />} />
             <Route path="/products/:productId" element={<ProductDetailPage />} />
-            <Route path="/approach" element={<ApproachPage />} />
+            <Route path="/journey" element={<JourneyPage />} />
+            <Route path="/approach" element={<Navigate to="/about#approach" replace />} />
             <Route path="/contact" element={<ContactPage />} />
           </Routes>
         </Layout>

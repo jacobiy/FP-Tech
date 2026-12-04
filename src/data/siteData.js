@@ -28,7 +28,7 @@ export const PRODUCTS = [
       },
       {
         title: 'Agencies',
-        description: 'Manage multi-unit portfolios and enquiries in one place.',
+        description: 'Manage multi unit portfolios and enquiries in one place.',
       },
     ],
   },
@@ -55,7 +55,7 @@ export const PRODUCTS = [
       },
       {
         title: 'Safety Alerts',
-        description: 'Fast, accessible tools built for real-world emergencies.',
+        description: 'Fast, accessible tools built for real world emergencies.',
       },
       {
         title: 'Any Transport',
@@ -164,5 +164,29 @@ export const APPROACH_STEPS = [
     stageTitle: 'Improve',
     shortDescription: 'Refine from live feedback.',
     stageDescription: 'Continuously improve the experience.',
+  },
+];
+
+export const JOURNEY_MILESTONES = [
+  {
+    date: 'January 2026',
+    title: 'Started with Place4U',
+    description:
+      'Began our journey by building Place4U to simplify accommodation discovery and connect seekers directly with landlords and property managers.',
+    tag: 'Origin',
+  },
+  {
+    date: 'December 2026',
+    title: 'Launched FP Technologies (Pty) Ltd',
+    description:
+      'Officially launched For The People Technologies as our parent technology company (Reg. No. K2026972824) to build independent software products across industries.',
+    tag: 'Launch',
+  },
+  {
+    date: 'Ongoing',
+    title: 'Developing SafetyRide & LocalTender',
+    description:
+      'Expanded our product portfolio by starting development on SafetyRide for personal and transport safety, alongside LocalTender for competitive local service procurement.',
+    tag: 'Expansion',
   },
 ];
