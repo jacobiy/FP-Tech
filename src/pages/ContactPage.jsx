@@ -245,11 +245,15 @@ export default function ContactPage() {
               <span className="text-xs font-semibold uppercase tracking-widest text-zinc-500">
                 Company Information
               </span>
-              <h2 className="font-display text-2xl font-bold text-zinc-950">FP Technologies</h2>
+              <h2 className="font-display text-2xl font-bold text-zinc-950">FP Technologies (Pty) Ltd</h2>
               <p className="text-sm text-zinc-600 leading-relaxed">
-                For The People Technologies — building and operating practical digital products across property, safety, and local service marketplaces.
+                For The People Technologies — registered in South Africa.
               </p>
               <div className="pt-4 border-t border-zinc-200 space-y-4 text-sm">
+                <div>
+                  <p className="font-semibold text-zinc-950">Registration Number</p>
+                  <p className="text-zinc-600">K2026972824</p>
+                </div>
                 <div>
                   <p className="font-semibold text-zinc-950">Official Email</p>
                   <p className="text-zinc-600">[Official contact email to be supplied]</p>

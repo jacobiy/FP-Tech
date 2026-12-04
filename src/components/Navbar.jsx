@@ -31,16 +31,16 @@ export default function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-zinc-200">
-      <div className="w-full pl-[15px] pr-5 sm:pr-6 lg:pr-8 h-20 flex items-center justify-between gap-6">
+      <div className="w-full pl-[15px] pr-5 sm:pr-6 lg:pr-8 h-20 sm:h-24 flex items-center justify-between gap-6">
         <Link
           to="/"
           className="flex items-center shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-950 rounded py-1"
           aria-label="FP Technologies Home"
         >
           <motion.img
-            src="/images/fp-logo.svg"
+            src="/images/logo-light.png"
             alt="FP Technologies — For The People Technologies"
-            className="h-9 w-auto"
+            className="h-10 sm:h-12 w-auto object-contain object-left"
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
             transition={SPRING_SNAPPY}
@@ -80,14 +80,12 @@ export default function Navbar() {
         </nav>
 
         <div className="flex items-center gap-3 shrink-0">
-          <motion.div whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.96 }} transition={SPRING_SNAPPY}>
-            <Link
-              to="/contact"
-              className="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded bg-zinc-950 text-white text-sm font-semibold hover:bg-zinc-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-950 focus-visible:ring-offset-2 transition-colors duration-150"
-            >
-              Get in Touch
-            </Link>
-          </motion.div>
+          <Link
+            to="/contact"
+            className="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded bg-zinc-950 text-white text-sm font-semibold hover:bg-zinc-800 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-950 focus-visible:ring-offset-2 transition-all duration-150"
+          >
+            Get in Touch
+          </Link>
 
           <button
             type="button"

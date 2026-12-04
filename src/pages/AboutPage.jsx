@@ -31,20 +31,19 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="py-16 sm:py-24 px-5 sm:px-6 lg:px-8 bg-white border-b border-zinc-200">
-        <RevealSection className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      <section className="py-12 sm:py-20 px-5 sm:px-6 lg:px-8 bg-white border-b border-zinc-200">
+        <RevealSection className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start">
           <div className="lg:col-span-5">
             <span className="text-xs font-semibold uppercase tracking-widest text-zinc-500">Who We Are</span>
-            <h2 className="mt-2 font-display text-3xl sm:text-4xl font-bold text-zinc-950">
+            <h2 className="mt-2 font-display text-2xl sm:text-4xl font-bold text-zinc-950">
               For The People Technologies.
             </h2>
           </div>
-          <div className="lg:col-span-7 space-y-5 text-base sm:text-lg text-zinc-600 leading-relaxed">
-            <p>FP Technologies develops and operates digital products and software solutions across different industries.</p>
+          <div className="lg:col-span-7 space-y-4 text-sm sm:text-lg text-zinc-600 leading-relaxed">
+            <p>FP Technologies (Pty) Ltd develops and operates independent digital products across different industries.</p>
             <p>
-              Our focus is on identifying challenges, understanding the people affected by them and creating technology that provides practical solutions.
+              We focus on identifying everyday challenges and building practical, accessible software that solves them.
             </p>
-            <p>We believe technology has the potential to improve everyday experiences when it is developed with purpose.</p>
           </div>
         </RevealSection>
       </section>

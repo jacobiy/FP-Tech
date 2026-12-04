@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" fill="none" role="img" aria-label="Place4U">
+  <path d="M24 10L8 23V44H18V32H30V44H40V23L24 10Z" stroke="#09090B" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="24" cy="22" r="3" fill="#09090B"/>
+  <text x="54" y="34" font-family="Manrope, Inter, system-ui, sans-serif" font-weight="800" font-size="24" letter-spacing="-0.6" fill="#09090B">Place4U</text>
+  <text x="54" y="47" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="8.5" letter-spacing="1.4" fill="#71717A">ACCOMMODATION</text>
+</svg>

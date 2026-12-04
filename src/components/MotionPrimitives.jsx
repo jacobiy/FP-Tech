@@ -96,9 +96,9 @@ export function MagneticWrap({ children, className = '' }) {
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
       style={{ x: springX, y: springY }}
-      whileHover={{ scale: 1.03 }}
-      whileTap={{ scale: 0.96 }}
-      transition={SPRING_SNAPPY}
+      whileHover={{ scale: 1.02 }}
+      whileTap={{ scale: 0.98 }}
+      transition={{ duration: 0.12, ease: 'easeOut' }}
       className={`inline-block ${className}`}
     >
       {children}
